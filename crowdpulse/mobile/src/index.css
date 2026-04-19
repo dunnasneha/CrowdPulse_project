@@ -1,0 +1,44 @@
+:root {
+  --primary: #00f2ff;
+  --secondary: #7000ff;
+  --bg: #0a0a0c;
+  --card: rgba(255, 255, 255, 0.05);
+  --glass: rgba(255, 255, 255, 0.1);
+}
+
+body {
+  background-color: var(--bg);
+  color: #fff;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.glass-card {
+  background: var(--card);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--glass);
+  border-radius: 16px;
+  padding: 20px;
+  margin: 10px;
+}
+
+.heatmap-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background: radial-gradient(circle at 50% 50%, rgba(255, 0, 0, 0.2), transparent 70%);
+}
+
+.status-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status-low { background: #00ff8822; color: #00ff88; }
+.status-med { background: #ffaa0022; color: #ffaa00; }
+.status-high { background: #ff440022; color: #ff4400; }

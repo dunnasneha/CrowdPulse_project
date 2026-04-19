@@ -1,0 +1,31 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "SEC_101",
+      "properties": {
+        "label": "Concourse Section 101",
+        "category": "concourse",
+        "capacity": 500
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.12, 51.50]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "GATE_A",
+      "properties": {
+        "label": "Main Entrance Gate A",
+        "category": "gate",
+        "capacity": 2000
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-0.121, 51.501]
+      }
+    }
+  ]
+}

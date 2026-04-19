@@ -1,0 +1,30 @@
+version: '3.8'
+
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "4000:4000"
+    environment:
+      - PORT=4000
+      - REDIS_URL=redis://redis:6379
+
+  redis:
+    image: redis:alpine
+    ports:
+      - "6379:6379"
+
+  mobile:
+    build: ./mobile
+    ports:
+      - "5173:5173"
+
+  dashboard:
+    build: ./dashboard
+    ports:
+      - "5174:5174"
+
+  edge-simulator:
+    build: ./edge
+    depends_on:
+      - backend
